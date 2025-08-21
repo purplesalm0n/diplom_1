@@ -1,0 +1,6 @@
+target/
+!target/site/jacoco/index.html
+.idea/
+*.iml
+out/
+.DS_Store
